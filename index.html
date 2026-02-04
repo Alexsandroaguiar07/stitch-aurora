@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aurora Web Background Variant 1</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#256af4",
+                        "background-light": "#f5f6f8",
+                        "background-dark": "#0b0f1a",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .aurora-bg {
+            background-color: #0b0f1a;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            overflow: hidden;
+        }
+        .blob {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.4;
+        }
+        .blob-1 { top: -10%; left: -10%; width: 500px; height: 500px; background: #00ffcc; }
+        .blob-2 { top: 20%; right: -5%; width: 600px; height: 600px; background: #256af4; }
+        .blob-3 { bottom: -10%; left: 20%; width: 550px; height: 550px; background: #a855f7; }
+        .blob-4 { top: 40%; left: 40%; width: 400px; height: 400px; background: #10b981; }
+        
+        .glass-panel {
+            background: rgba(16, 22, 35, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-white overflow-x-hidden min-h-screen">
+<!-- Aurora Background Effect -->
+<div class="aurora-bg">
+<div class="blob blob-1"></div>
+<div class="blob blob-2"></div>
+<div class="blob blob-3"></div>
+<div class="blob blob-4"></div>
+</div>
+<div class="layout-container flex h-full grow flex-col">
+<!-- Top Navigation -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-white/10 px-10 py-3 glass-panel sticky top-0 z-50">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-white">
+<div class="size-8 flex items-center justify-center bg-primary rounded-lg">
+<span class="material-symbols-outlined text-white">ac_unit</span>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Aurora Admin</h2>
+</div>
+<label class="flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full glass-panel">
+<div class="text-[#90a4cb] flex border-none bg-transparent items-center justify-center pl-4 rounded-l-lg" data-icon="MagnifyingGlass">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-0 border-none bg-transparent focus:border-none h-full placeholder:text-[#90a4cb] px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="Search analytics..." value=""/>
+</div>
+</label>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Dashboard</a>
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Analytics</a>
+<a class="text-[#90a4cb] text-sm font-medium leading-normal hover:text-white transition-colors" href="#">Reports</a>
+<a class="text-[#90a4cb] text-sm font-medium leading-normal hover:text-white transition-colors" href="#">Settings</a>
+</div>
+<div class="flex gap-2">
+<button class="flex cursor-pointer items-center justify-center rounded-lg h-10 w-10 glass-panel hover:bg-white/10 text-white transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="flex cursor-pointer items-center justify-center rounded-lg h-10 w-10 glass-panel hover:bg-white/10 text-white transition-colors">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border border-white/20" data-alt="Professional user profile avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB7UsE5USLVsp3l_DrX9e-A7o2ccBJXl0GAyzTQXhTS5J6uZPYUYMglM1z1MTIv_qQ8g2BYpdi36aGmnLxGGKi0omA0piWSMB271z45gkYXsT6qgc_mT1M9icLeFPkG8SPweDYmWiL6RJCT1jSXcs4hzkaxu0QjoaX96zVINdM1Pb_GzRAtSXUEPBZGzfbXawrZG5NhFicZJw658ExWgFz3fkAAqE7-1UuXE64Rq_0BWW93j8op9QxeUUN0ZEkm7GDuhIn6PI1h7vIC");'></div>
+</div>
+</header>
+<div class="flex flex-1">
+<!-- Sidebar Navigation -->
+<aside class="w-64 hidden lg:flex flex-col border-r border-white/10 glass-panel p-4 gap-6 sticky top-[65px] h-[calc(100vh-65px)]">
+<div class="flex flex-col">
+<h3 class="text-white text-xs font-bold uppercase tracking-widest opacity-50 px-3 mb-2">Main Menu</h3>
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary text-white">
+<span class="material-symbols-outlined" data-icon="Layout">dashboard</span>
+<p class="text-sm font-medium">Overview</p>
+</div>
+<div class="flex items-center gap-3 px-3 py-2 rounded-lg text-[#90a4cb] hover:bg-white/5 hover:text-white transition-all cursor-pointer">
+<span class="material-symbols-outlined" data-icon="ChartLine">insights</span>
+<p class="text-sm font-medium">Performance</p>
+</div>
+<div class="flex items-center gap-3 px-3 py-2 rounded-lg text-[#90a4cb] hover:bg-white/5 hover:text-white transition-all cursor-pointer">
+<span class="material-symbols-outlined" data-icon="Briefcase">work</span>
+<p class="text-sm font-medium">Projects</p>
+</div>
+<div class="flex items-center gap-3 px-3 py-2 rounded-lg text-[#90a4cb] hover:bg-white/5 hover:text-white transition-all cursor-pointer">
+<span class="material-symbols-outlined" data-icon="Users">group</span>
+<p class="text-sm font-medium">Team</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col">
+<h3 class="text-white text-xs font-bold uppercase tracking-widest opacity-50 px-3 mb-2">Resources</h3>
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-3 px-3 py-2 rounded-lg text-[#90a4cb] hover:bg-white/5 hover:text-white transition-all cursor-pointer">
+<span class="material-symbols-outlined" data-icon="FileText">description</span>
+<p class="text-sm font-medium">Documents</p>
+</div>
+<div class="flex items-center gap-3 px-3 py-2 rounded-lg text-[#90a4cb] hover:bg-white/5 hover:text-white transition-all cursor-pointer">
+<span class="material-symbols-outlined" data-icon="ChatsCircle">forum</span>
+<p class="text-sm font-medium">Help Center</p>
+</div>
+</div>
+</div>
+<div class="mt-auto glass-panel p-4 rounded-xl border border-primary/30">
+<p class="text-xs text-primary font-bold mb-1">PRO PLAN</p>
+<p class="text-sm text-white mb-3">Get unlimited storage &amp; advanced analytics.</p>
+<button class="w-full py-2 bg-primary text-white text-xs font-bold rounded-lg hover:bg-primary/80 transition-all">Upgrade Now</button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto">
+<div class="max-w-6xl mx-auto px-6 py-8">
+<!-- Page Heading -->
+<div class="flex flex-wrap justify-between items-end gap-3 mb-8">
+<div class="flex flex-col gap-1">
+<p class="text-white text-4xl font-black leading-tight tracking-[-0.033em]">Aurora Dashboard</p>
+<p class="text-[#90a4cb] text-base font-normal leading-normal">Operational status: <span class="text-[#0bda5e] font-bold">Stable</span> • Last updated 2 mins ago</p>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center gap-2 glass-panel px-4 py-2 rounded-lg text-sm font-bold border border-white/10 hover:bg-white/5">
+<span class="material-symbols-outlined text-sm">calendar_today</span> Jan 1 - Jun 30
+                            </button>
+<button class="bg-primary text-white px-4 py-2 rounded-lg text-sm font-bold hover:bg-primary/80 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">download</span> Export Report
+                            </button>
+</div>
+</div>
+<!-- Stats Grid -->
+<div class="flex flex-wrap gap-4 mb-8">
+<div class="flex min-w-[200px] flex-1 flex-col gap-2 rounded-xl p-6 glass-panel border border-white/10 shadow-xl">
+<div class="flex justify-between items-start">
+<p class="text-[#90a4cb] text-sm font-medium leading-normal">Total Revenue</p>
+<span class="material-symbols-outlined text-primary">payments</span>
+</div>
+<p class="text-white tracking-light text-3xl font-bold leading-tight">$145,231</p>
+<p class="text-[#0bda5e] text-sm font-medium leading-normal flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">trending_up</span> +12.5% vs last month
+                            </p>
+</div>
+<div class="flex min-w-[200px] flex-1 flex-col gap-2 rounded-xl p-6 glass-panel border border-white/10 shadow-xl">
+<div class="flex justify-between items-start">
+<p class="text-[#90a4cb] text-sm font-medium leading-normal">Active Users</p>
+<span class="material-symbols-outlined text-primary">person</span>
+</div>
+<p class="text-white tracking-light text-3xl font-bold leading-tight">12,402</p>
+<p class="text-[#0bda5e] text-sm font-medium leading-normal flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">trending_up</span> +5.1% vs yesterday
+                            </p>
+</div>
+<div class="flex min-w-[200px] flex-1 flex-col gap-2 rounded-xl p-6 glass-panel border border-white/10 shadow-xl">
+<div class="flex justify-between items-start">
+<p class="text-[#90a4cb] text-sm font-medium leading-normal">Conversion Rate</p>
+<span class="material-symbols-outlined text-primary">data_thresholding</span>
+</div>
+<p class="text-white tracking-light text-3xl font-bold leading-tight">3.2%</p>
+<p class="text-[#fa6238] text-sm font-medium leading-normal flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">trending_down</span> -0.4% from average
+                            </p>
+</div>
+<div class="flex min-w-[200px] flex-1 flex-col gap-2 rounded-xl p-6 glass-panel border border-white/10 shadow-xl">
+<div class="flex justify-between items-start">
+<p class="text-[#90a4cb] text-sm font-medium leading-normal">System Load</p>
+<span class="material-symbols-outlined text-primary">terminal</span>
+</div>
+<p class="text-white tracking-light text-3xl font-bold leading-tight">24%</p>
+<p class="text-[#0bda5e] text-sm font-medium leading-normal flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">check_circle</span> Optimized
+                            </p>
+</div>
+</div>
+<!-- Charts Grid -->
+<div class="flex flex-wrap gap-6 mb-8">
+<!-- Area Chart -->
+<div class="flex min-w-[320px] flex-1 flex-col gap-2 rounded-xl glass-panel border border-white/10 p-6 shadow-2xl">
+<div class="flex justify-between items-center mb-4">
+<div>
+<p class="text-white text-lg font-bold">Traffic Growth</p>
+<div class="flex items-center gap-2">
+<p class="text-[#90a4cb] text-xs">Semi-annual trend</p>
+<p class="text-[#0bda5e] text-xs font-bold">+14%</p>
+</div>
+</div>
+<p class="text-white tracking-light text-2xl font-bold truncate">245k</p>
+</div>
+<div class="flex min-h-[200px] flex-1 flex-col gap-8 py-4">
+<svg fill="none" height="180" preserveaspectratio="none" viewbox="-3 0 478 150" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25V149H326.769H0V109Z" fill="url(#paint0_linear)"></path>
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25" stroke="#256af4" stroke-linecap="round" stroke-width="3"></path>
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="paint0_linear" x1="236" x2="236" y1="1" y2="149">
+<stop stop-color="#256af4" stop-opacity="0.4"></stop>
+<stop offset="1" stop-color="#256af4" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+</svg>
+<div class="flex justify-around">
+<p class="text-[#90a4cb] text-[11px] font-bold uppercase tracking-widest">Jan</p>
+<p class="text-[#90a4cb] text-[11px] font-bold uppercase tracking-widest">Feb</p>
+<p class="text-[#90a4cb] text-[11px] font-bold uppercase tracking-widest">Mar</p>
+<p class="text-[#90a4cb] text-[11px] font-bold uppercase tracking-widest">Apr</p>
+<p class="text-[#90a4cb] text-[11px] font-bold uppercase tracking-widest">May</p>
+<p class="text-[#90a4cb] text-[11px] font-bold uppercase tracking-widest">Jun</p>
+</div>
+</div>
+</div>
+<!-- Bar Chart -->
+<div class="flex min-w-[320px] flex-1 flex-col gap-2 rounded-xl glass-panel border border-white/10 p-6 shadow-2xl">
+<div class="flex justify-between items-center mb-4">
+<div>
+<p class="text-white text-lg font-bold">Revenue streams</p>
+<div class="flex items-center gap-2">
+<p class="text-[#90a4cb] text-xs">Distribution by month</p>
+<p class="text-[#0bda5e] text-xs font-bold">+8%</p>
+</div>
+</div>
+<p class="text-white tracking-light text-2xl font-bold truncate">$89k</p>
+</div>
+<div class="grid min-h-[200px] grid-flow-col gap-4 grid-rows-[1fr_auto] items-end justify-items-center px-3 py-4">
+<div class="bg-primary/40 rounded-t-lg w-full transition-all hover:bg-primary" style="height: 20%;"></div>
+<p class="text-[#90a4cb] text-[11px] font-bold uppercase tracking-widest">Jan</p>
+<div class="bg-primary/40 rounded-t-lg w-full transition-all hover:bg-primary" style="height: 45%;"></div>
+<p class="text-[#90a4cb] text-[11px] font-bold uppercase tracking-widest">Feb</p>
+<div class="bg-primary/40 rounded-t-lg w-full transition-all hover:bg-primary" style="height: 60%;"></div>
+<p class="text-[#90a4cb] text-[11px] font-bold uppercase tracking-widest">Mar</p>
+<div class="bg-primary/40 rounded-t-lg w-full transition-all hover:bg-primary" style="height: 35%;"></div>
+<p class="text-[#90a4cb] text-[11px] font-bold uppercase tracking-widest">Apr</p>
+<div class="bg-primary/40 rounded-t-lg w-full transition-all hover:bg-primary" style="height: 90%;"></div>
+<p class="text-[#90a4cb] text-[11px] font-bold uppercase tracking-widest">May</p>
+<div class="bg-primary/40 rounded-t-lg w-full transition-all hover:bg-primary" style="height: 55%;"></div>
+<p class="text-[#90a4cb] text-[11px] font-bold uppercase tracking-widest">Jun</p>
+</div>
+</div>
+</div>
+<!-- Bottom Content / Recent Activity -->
+<div class="rounded-xl glass-panel border border-white/10 p-6 shadow-xl mb-8">
+<div class="flex justify-between items-center mb-6">
+<h3 class="text-xl font-bold">Recent System Logs</h3>
+<button class="text-primary text-sm font-bold hover:underline">View All Logs</button>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-4 p-4 rounded-lg bg-white/5 border border-white/5">
+<div class="size-10 rounded-full bg-[#0bda5e]/20 flex items-center justify-center text-[#0bda5e]">
+<span class="material-symbols-outlined">sync</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold">Database Backup Successful</p>
+<p class="text-xs text-[#90a4cb]">System automation completed full cloud backup</p>
+</div>
+<p class="text-xs text-[#90a4cb] font-medium">12 mins ago</p>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-lg bg-white/5 border border-white/5">
+<div class="size-10 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">shield</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold">Security Protocol Updated</p>
+<p class="text-xs text-[#90a4cb]">SSL certificate renewed for main production domain</p>
+</div>
+<p class="text-xs text-[#90a4cb] font-medium">2 hours ago</p>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-lg bg-white/5 border border-white/5">
+<div class="size-10 rounded-full bg-[#fa6238]/20 flex items-center justify-center text-[#fa6238]">
+<span class="material-symbols-outlined">warning</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold">High Latency Detected</p>
+<p class="text-xs text-[#90a4cb]">Asia-Pacific nodes experiencing higher than usual ping</p>
+</div>
+<p class="text-xs text-[#90a4cb] font-medium">5 hours ago</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>
